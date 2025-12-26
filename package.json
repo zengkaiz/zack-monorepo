@@ -1,0 +1,19 @@
+{
+  "name": "zack-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "init": "lerna init",
+    "pub": "lerna publish from-package --registry http://47.93.181.79:4873",
+    "version": "lerna version",
+    "bootstrap": "lerna bootstrap"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "lerna": "^9.0.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/lerna/schemas/lerna-schema.json",
+  "version": "0.0.0",
+  "npmClient": "pnpm",
+  "command": {
+    "publish": {
+      "registry": "http://47.93.181.79:4873"
+    }
+  }
+}
